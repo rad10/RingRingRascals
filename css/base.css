@@ -1,0 +1,46 @@
+@font-face {
+	font-family:Splurge;
+	src:url(../fonts/splurge.ttf);
+}
+
+body {
+    background-color: #782BE6;
+    /* background-color: #1E8AAE; */
+}
+
+nav {
+    background-color: #FEC93A;
+}
+
+nav a:hover {
+    background-color: #782BE6;
+}
+
+nav a:active {
+    background-color: #D94023;
+}
+
+div#body {
+    background-color: white;
+}
+
+#homepage-logo {
+    text-align: center;
+}
+
+#homepage-logo img {
+    background-color: white;
+    border: 10px solid #000;
+    border-radius: 15px;
+    max-height: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-family: Splurge;
+}
+
+footer {
+    background-color: #FEF1C7;
+}
